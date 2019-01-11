@@ -1,0 +1,3 @@
+**2019-01-11 v.0.0.7**
+
+* Many improvements
