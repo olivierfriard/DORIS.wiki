@@ -1,3 +1,11 @@
+**v. 0.0.13 2019-06-07 NOT RELEASED**
+
+* added "stay on top" check box on frame viewer widgets
+
+* reorganized widgets on the main window to reduce the minimum window height
+
+
+
 **2019-01-11 v.0.0.7**
 
 * Many improvements
