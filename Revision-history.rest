@@ -1,3 +1,7 @@
+**v. 0.0.15 2019-07 NOT RELEASED**
+
+**v. 0.0.14 2019-07 NOT RELEASED**
+
 **v. 0.0.13 2019-06-07 NOT RELEASED**
 
 * added "stay on top" check box on frame viewer widgets
