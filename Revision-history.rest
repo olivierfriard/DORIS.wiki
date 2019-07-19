@@ -1,4 +1,9 @@
-**v. 0.0.15 2019-07 NOT RELEASED**
+**v. 0.0.16 2019-07-17 NOT RELEASED**
+
+* rectangle arena can be defined by clicking 2 edges (no order)
+
+**v. 0.0.15 2019-07-17 NOT RELEASED**
+
 
 **v. 0.0.14 2019-07 NOT RELEASED**
 
