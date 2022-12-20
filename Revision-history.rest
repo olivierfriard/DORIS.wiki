@@ -1,3 +1,10 @@
+**v. 2022.12.19 (2022-12-19)**
+
+* added global error management in order to avoid crash
+
+* modified logo
+
+
 **v. 20.3.16**
 
 * introduced new navigation buttons (to hold down)
